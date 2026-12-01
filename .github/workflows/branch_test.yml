@@ -24,14 +24,6 @@ on:
         required: true
         type: string
         default: 'main'
-      version:
-        description: 'Release version tag'
-        required: true
-        type: string
-      run_connection:
-        description: 'Run connection test'
-        type: boolean
-        default: true
 
 permissions: {}
 
